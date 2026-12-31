@@ -36,8 +36,8 @@ Bot para Discord desenvolvido em Python que identifica links do YouTube e SoundC
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/SEU-USUARIO/Discord-Music-Bot.git
-   cd Discord-Music-Bot
+   git clone https://github.com/EuBrianTa/Discord-Downloader-Music-Bot.git
+   cd Discord-Downloader-Music-Bot
    ```
 
 2. Crie e ative um ambiente virtual (recomendado):
